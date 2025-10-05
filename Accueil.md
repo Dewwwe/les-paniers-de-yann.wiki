@@ -1,9 +1,9 @@
 Bienvenue sur le wiki pour Les Paniers de Yann 
 
 Sommaire :  
-    - Admin  
-        -  
-    - Utilisateur  
-        -  
-    - Développeur  
-        - Déploiements  
+- Admin  
+    - TODO  
+- Utilisateur  
+    - TODO  
+- Développeur  
+    - Déploiements  
