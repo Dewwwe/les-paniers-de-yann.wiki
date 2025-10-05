@@ -3,8 +3,17 @@ Bienvenue sur le wiki pour Les Paniers de Yann
 
 Sommaire :  
 - Admin  
-    - TODO  
+    - Accès  
 - Utilisateur  
     - TODO  
 - Développeur  
     - Déploiements  
+- Roadmap 
+
+
+Retrouvez l'actualité des dernières nouveautés sur le site ici : https://github.com/Dewwwe/lpdy-prestashop-theme/releases
+
+Déclarez vos problèmes sur le site : https://github.com/Dewwwe/lpdy-prestashop-theme/issues
+
+
+Merci de votre aide !!
