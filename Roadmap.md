@@ -7,9 +7,6 @@ Retrouvez sur cette page tous les changements / améliorations que nous avons pr
 - Améliorer le formulaire d'adresse 
 - Style des pages mot de passe oublier et récupération de mot de passe 
 - Faire la page d'accueil 
-- Ajouter la page de contact 
-- Style des page maintenance et page erreur serveur 
-- Meilleur positionnement pour le check de newsletter
 - Amélioration de la page historique des commandes 
 
 
@@ -19,3 +16,8 @@ Retrouvez sur cette page tous les changements / améliorations que nous avons pr
 
 ## Long terme 
 - Des recettes à faire avec les produits du site 
+
+## Terminé
+- Ajouter la page de contact
+- Style de la page maintenance 
+- Meilleur positionnement pour le check de newsletter
