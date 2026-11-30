@@ -8,6 +8,7 @@ Sommaire :
     - TODO  
 - Développeur  
     - Déploiements  
+    - Rafraîchir le catalogue du dev  
 - Roadmap 
 
 
